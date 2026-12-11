@@ -133,7 +133,7 @@ const inputSchema = {
     .number()
     .int()
     .min(0)
-    .max(9)
+    .max(20)
     .optional()
     .describe(
       "How many extra guests this person brings. Only valid with status 'confirmed', " +

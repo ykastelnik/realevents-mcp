@@ -196,7 +196,7 @@ const inputSchema = {
     .number()
     .int()
     .min(0)
-    .max(9)
+    .max(20)
     .optional()
     .describe("How many extra guests each attendee may bring. 0 disables plus-ones."),
   plus_ones_detail: z
